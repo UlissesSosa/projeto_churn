@@ -1,0 +1,23 @@
+# Arquivos Python gerados
+__pycache__/
+*.pyc
+*.pyo
+*.pkl
+*.pickle
+
+# Ambiente virtual
+venv/
+env/
+.env
+.venv
+
+# Arquivos do Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Arquivos de configuração do VSCode
+.vscode/
+
+# Arquivos de dados sensíveis (se houver)
+*.key
+*.secret
